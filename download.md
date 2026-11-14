@@ -104,7 +104,7 @@ title: Скачать
 [XIV Rus и остальные моды в Dawntrail]({{ '/announcements/dawntrail' | relative_url }}) -->
 
 Полная инструкция выйдет на сайте позже. На данный момент есть инструкции в наших социальных сетях:
-* ВКонтакте - https://vk.ru/@ffxiv_rus-ustanovka-novogo-plagina
+* ВКонтакте - [https://vk.ru/@ffxiv_rus-ustanovka-novogo-plagina](https://vk.ru/@ffxiv_rus-ustanovka-novogo-plagina)
 * Discord (для работы ссылки нужно быть на нашем [сервере XIV Rus](https://discord.gg/e6z2VY8fNj)) - https://discord.com/channels/1034786133231534092/1571251740924182568
 
 <!-- [Скачать](https://github.com/xivrus/xiv_ru_weblate/releases/latest/download/release.pmp){: .site-masthead__button mx-2 mb-2}
