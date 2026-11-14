@@ -103,8 +103,9 @@ title: Скачать
 Более подробно см. объявления касательно Dawntrail:\
 [XIV Rus и остальные моды в Dawntrail]({{ '/announcements/dawntrail' | relative_url }}) -->
 
-Инструкция по установке опубликована в Discord и группе ВКонтакте.\
-Инструкция на сайте выйдет позже. Ссылка на иструкцию будет размещена здесь.
+Полная инструкция выйдет на сайте позже. На данный момент есть инструкции в наших социальных сетях:
+* ВКонтакте - https://vk.ru/@ffxiv_rus-ustanovka-novogo-plagina
+* Discord (для работы ссылки нужно быть на нашем [сервере XIV Rus](https://discord.gg/e6z2VY8fNj)) - https://discord.com/channels/1034786133231534092/1571251740924182568
 
 <!-- [Скачать](https://github.com/xivrus/xiv_ru_weblate/releases/latest/download/release.pmp){: .site-masthead__button mx-2 mb-2}
 [Зеркало](https://builds.xivrus.ru/releases/XIVRus-1.19.1-2026-09-20-23-26.pmp){: .site-masthead__button mx-2 mb-2}
