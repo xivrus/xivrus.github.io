@@ -13,7 +13,7 @@ title: Скачать
 
 Полная инструкция установки выйдет на сайте позже. На данный момент есть инструкции в наших социальных сетях:
 * ВКонтакте - [https://vk.ru/@ffxiv_rus-ustanovka-novogo-plagina](https://vk.ru/@ffxiv_rus-ustanovka-novogo-plagina)
-* Discord (для работы ссылки нужно быть на нашем [сервере XIV Rus](https://discord.gg/e6z2VY8fNj)) - https://discord.com/channels/1034786133231534092/1571251740924182568
+* Discord (для работы ссылки нужно быть на нашем [сервере XIV Rus](https://discord.gg/e6z2VY8fNj)) - [https://discord.com/channels/1034786133231534092/1571251740924182568](https://discord.com/channels/1034786133231534092/1571251740924182568)
 
 <!--**ВНИМАНИЕ!**\
 Модификация временно недоступна для скачивания, пока мы не обновим её для новой версии игры **7.58**.-->
