@@ -15,12 +15,6 @@ title: Скачать
 * ВКонтакте - [https://vk.ru/@ffxiv_rus-ustanovka-novogo-plagina](https://vk.ru/@ffxiv_rus-ustanovka-novogo-plagina)
 * Discord (для работы ссылки нужно быть на нашем [сервере XIV Rus](https://discord.gg/e6z2VY8fNj)) - [https://discord.com/channels/1034786133231534092/1571251740924182568](https://discord.com/channels/1034786133231534092/1571251740924182568)
 
-<!--**ВНИМАНИЕ!**\
-Модификация временно недоступна для скачивания, пока мы не обновим её для новой версии игры **7.58**.-->
-<!-- Так как это новое дополнение, ждать обновление перевода придётся **сильно дольше, чем обычно**.\
-**Удалите текущую версию русификатора.**\
-Более подробно см. объявления касательно Dawntrail: [XIV Rus и остальные моды в Dawntrail]({{ '/announcements/dawntrail' | relative_url }}) -->
-
 ### Текущий прогресс перевода {#current-progress}
 
 <details style="color: #d8d8d8">
@@ -98,20 +92,5 @@ title: Скачать
 {% include_relative {{ latest_changelog_file.path }} %}
 
 ---
-
-<!-- Скачивание временно недоступно,\
-ожидайте обновление модификации\
-под новую версию игры **7.58**.\ -->
-<!-- Так как это новое дополнение,\
-ждать обновление перевода придётся\
-**сильно дольше, чем обычно**.\
-**Удалите текущую версию русификатора.**\
-Более подробно см. объявления касательно Dawntrail:\
-[XIV Rus и остальные моды в Dawntrail]({{ '/announcements/dawntrail' | relative_url }}) -->
-
-<!-- [Скачать](https://github.com/xivrus/xiv_ru_weblate/releases/latest/download/release.pmp){: .site-masthead__button mx-2 mb-2}
-[Зеркало](https://builds.xivrus.ru/releases/XIVRus-1.19.1-2026-09-20-23-26.pmp){: .site-masthead__button mx-2 mb-2}
-
-Если плохо скачивается по кнопке <<Скачать>>, попробуйте кнопку <<Зеркало>>. -->
 
 [История изменений прошлых версий](/changelog)
