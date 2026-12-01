@@ -7,7 +7,7 @@ title: Скачать
 {% assign latest_changelog_file = changelogs.files | last %}
 {% assign latest_version        = latest_changelog_file.basename %}
 
-## Последняя версия --- {{ latest_version }} (для патча 7.58) {#latest}
+## Последняя версия --- {{ latest_version }} (для патча 7.58hf1) {#latest}
 
 **Скачивать файлы перевода больше не требуется. Требуется установить наш новый плагин.**
 
@@ -36,6 +36,7 @@ title: Скачать
     * **Тень Мхака** (*The Shadow of Mhach*)
     * **Александр** (*Alexander*)
     * **YoRHa: Тёмный апокалипсис** (*YoRHa: Dark Apocalypse*)
+    * **Омега** (*Omega*)
   * Задания классов и профессий:
     * **Арканист** (*Arcanist*) --- ур. 1--30
     * **Призыватель** (*Summoner*) --- ур. 30--50
