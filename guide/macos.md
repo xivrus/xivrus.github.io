@@ -7,8 +7,7 @@ title: Инструкции для macOS
 
 Локализация является модпаком для плагина Penumbra. Установка выполняется в 3 шага:
 1. [Установка и настройка неофициального лаунчера XIV&nbsp;on&nbsp;Mac](#install-xivonmac)
-2. [Установка плагина Penumbra](#install-penumbra)
-3. [Установка модпака](#install-modpack)
+2. [Установка плагинов XIV Rus и Penumbra](#install-penumbra)
 
 ## 1. Установка и настройка XIV&nbsp;on&nbsp;Mac {#install-xivonmac}
 
@@ -87,15 +86,11 @@ Penumbra является как раз плагином для Dalamud, пот�
 
 ![Установка XIV&nbsp;on&nbsp;Mac - 10](/assets/img/macos/install-10.png)
 
-## 2. Установка Penumbra {#install-penumbra}
+## 2. Установка плагинов XIV Rus и Penumbra {#install-penumbra}
 
 {% include guide/penumbra.md %}
 
-## 3. Установка модпака {#install-modpack}
-
-{% include guide/modpack-install.md %}
-
-# Обновление {#update}
+# Установка и обновление русификатора {#update}
 
 ---
 

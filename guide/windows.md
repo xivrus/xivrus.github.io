@@ -13,8 +13,7 @@ title: Инструкции для Windows
 
 Локализация является модпаком для плагина Penumbra. Установка выполняется в 3 шага:
 1. [Установка неофициального лаунчера XIVLauncher](#install-xivlauncher)
-2. [Установка плагина Penumbra](#install-penumbra)
-3. [Установка модпака](#import-modpack)
+2. [Установка плагинов XIV Rus и Penumbra](#install-penumbra)
 
 ## 1. Установка XIVLauncher {#install-xivlauncher}
 
@@ -79,15 +78,11 @@ Penumbra является как раз плагином для Dalamud, пот�
 
 Если вы хотите запускать XIVLauncher прямо из Steam, чтобы иметь оверлей Steam и чтобы Steam продолжал считать наигранные вами часы, то выполните шаги из FAQ разработчика: <https://goatcorp.github.io/faq/xl_troubleshooting#q-whats-the-deal-with-steam-support>.
 
-## 2. Установка Penumbra {#install-penumbra}
+## 2. Установка плагинов XIV Rus и Penumbra {#install-penumbra}
 
 {% include guide/penumbra.md %}
 
-## 3. Установка модпака {#install-modpack}
-
-{% include guide/modpack-install.md %}
-
-# Обновление {#update}
+# Установка и обновление русификатора {#update}
 
 ---
 
